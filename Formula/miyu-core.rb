@@ -1,16 +1,16 @@
-# Miyu 的核心和命令行（施工 RL-5，设计 60 第二节、第五节第 2 条）：装 GitHub Release 上的 miyu-core-<版本>-macos-aarch64.tar.gz。
+# Miyu 的核心和命令行：装 GitHub Release 上的 miyu-core-<版本>-macos-aarch64.tar.gz。
 # 这个文件是模板，由 `cargo xtask packaging <标签> --sums <SHA256SUMS>` 填好版本、哈希，再推到 tap 仓库 miyu-agent/homebrew-tap
 # （不是旧版 Miyu 的 SHORiN-KiWATA/homebrew-miyu）。
 #
 # 整层放进 libexec/（程序照自己真实位置的旁边找 resources/），bin/miyu 链过去；旁边写 install.toml（channel = "brew"，
 # `miyu upgrade` 照它说用 brew 升级）。终端、网页是另外的 formula，装在 share/miyu/packages/：核心照 `miyu` 所在目录的上一级
-# （不解开链接，也就是 Homebrew 前缀）找系统加装的那一层（设计 60 第三节）。
+# （不解开链接，也就是 Homebrew 前缀）找系统加装的那一层。
 class MiyuCore < Formula
   desc "AI assistant that runs on your own computer: the core and the command-line"
   homepage "https://github.com/miyu-agent/miyu"
-  url "https://github.com/miyu-agent/miyu/releases/download/v2026.11.0-rc.6/miyu-core-2026.11.0-rc.6-macos-aarch64.tar.gz"
-  version "2026.11.0-rc.6"
-  sha256 "a2169361161d86974136dc40974c49007a016e9916a34a14423ea9ed3508a32c"
+  url "https://github.com/miyu-agent/miyu/releases/download/v2026.11.0-rc.7/miyu-core-2026.11.0-rc.7-macos-aarch64.tar.gz"
+  version "2026.11.0-rc.7"
+  sha256 "bfc3235175a1440f02683914658ede30bcd5fdf4fe8dab60f5f7893f92660268"
   license "AGPL-3.0-or-later"
 
   depends_on arch: :arm64

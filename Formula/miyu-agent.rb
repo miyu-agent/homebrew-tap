@@ -1,13 +1,13 @@
-# Miyu 的终端版（施工 RL-5；施工 RL-12 改成终端版）：只依赖核心、终端两个 formula。要网页、托盘的装桌面版的 cask
+# Miyu 的终端版：只依赖核心、终端两个 formula。要网页、托盘的装桌面版的 cask
 # miyu-agent-desktop（就是 dmg 里那个 Miyu.app）。
 # Homebrew 的 formula 一定要有一个下载：用这一版的 SHA256SUMS（小，哈希由 `cargo xtask packaging` 照本地那份算），装进文档目录。
 # 这个文件是模板，由 `cargo xtask packaging <标签> --sums <SHA256SUMS>` 填好，再推到 tap 仓库 miyu-agent/homebrew-tap。
 class MiyuAgent < Formula
   desc "AI assistant that runs on your own computer: core and terminal interface"
   homepage "https://github.com/miyu-agent/miyu"
-  url "https://github.com/miyu-agent/miyu/releases/download/v2026.11.0-rc.6/SHA256SUMS"
-  version "2026.11.0-rc.6"
-  sha256 "4e2be89f773f8e71e0d1bcde90b96d68f8eb4d458119a12a10ad57489585bb83"
+  url "https://github.com/miyu-agent/miyu/releases/download/v2026.11.0-rc.7/SHA256SUMS"
+  version "2026.11.0-rc.7"
+  sha256 "9b392619c2fabcfe05fab0789b4f04b43a44b7c243782dca2e32f1b7b2879807"
   license "AGPL-3.0-or-later"
 
   depends_on arch: :arm64
