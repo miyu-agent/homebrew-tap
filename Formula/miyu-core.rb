@@ -8,9 +8,9 @@
 class MiyuCore < Formula
   desc "AI assistant that runs on your own computer: the core and the command-line"
   homepage "https://github.com/miyu-agent/miyu"
-  url "https://github.com/miyu-agent/miyu/releases/download/v2026.11.0-rc.10/miyu-core-2026.11.0-rc.10-macos-aarch64.tar.gz"
-  version "2026.11.0-rc.10"
-  sha256 "7c04e78beeec12603a3165f831dadae97f4f17b03345690232eea2f752e7535a"
+  url "https://github.com/miyu-agent/miyu/releases/download/v2026.11.0-rc.11/miyu-core-2026.11.0-rc.11-macos-aarch64.tar.gz"
+  version "2026.11.0-rc.11"
+  sha256 "7aa63dd84d5411f52684f5cb9db52330acd6459af89583a5799be2e9bdabfd5c"
   license "AGPL-3.0-or-later"
 
   depends_on arch: :arm64
