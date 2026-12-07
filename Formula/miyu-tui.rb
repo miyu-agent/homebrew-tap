@@ -7,9 +7,9 @@
 class MiyuTui < Formula
   desc "AI assistant that runs on your own computer: the terminal interface"
   homepage "https://github.com/miyu-agent/miyu"
-  url "https://github.com/miyu-agent/miyu/releases/download/v2026.11.0-rc.11/tui-2026.11.0-rc.11-macos-aarch64.tar.gz"
-  version "2026.11.0-rc.11"
-  sha256 "9f567a5ad9bcbad2cab583ed8cf301ee24dd709c197402b724d001b0c86078e7"
+  url "https://github.com/miyu-agent/miyu/releases/download/v2026.12.0-rc.12/tui-2026.12.0-rc.12-macos-aarch64.tar.gz"
+  version "2026.12.0-rc.12"
+  sha256 "a2e6c6e4ba5c860b54aaabaca006954b95c1b3289f72332e679ca2e73dcae385"
   license "AGPL-3.0-or-later"
 
   depends_on arch: :arm64
