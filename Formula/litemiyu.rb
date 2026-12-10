@@ -7,35 +7,39 @@
 # version 一行必须写：不写的话 Homebrew 照下载地址里的文件名猜版本，Linux x86_64 那个文件名（…-linux-x86_64.tar.gz）会被
 # 猜成 86.64。`brew audit` 在另外两个平台上会说这一行「和从地址里认出的版本重复」，不用照办。
 class Litemiyu < Formula
-  desc "Single-process agent harness for the terminal, one static program"
+  desc "Extremely lightweight yet user-friendly TUI agent harness for everyday work"
   homepage "https://github.com/miyu-agent/litemiyu"
-  version "2026.11.3"
+  version "2026.12.0"
   license "AGPL-3.0-or-later"
 
   on_macos do
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/miyu-agent/litemiyu/releases/download/v2026.11.3/litemiyu-2026.11.3-macos-aarch64.tar.gz"
-      sha256 "3e0af42035e0d8ef258d2eb5d39d4b37711c42a73681814632504b221620f593"
+      url "https://github.com/miyu-agent/litemiyu/releases/download/v2026.12.0/litemiyu-2026.12.0-macos-aarch64.tar.gz"
+      sha256 "5eca09ecd6f3e09bd3fa4aaf8df5910822abbfc439f96589ad17be1362b0b064"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/miyu-agent/litemiyu/releases/download/v2026.11.3/litemiyu-2026.11.3-linux-x86_64.tar.gz"
-      sha256 "203b597b0452c60355c4546473a265b7470d5dc5658d18402c6b5912bba48c17"
+      url "https://github.com/miyu-agent/litemiyu/releases/download/v2026.12.0/litemiyu-2026.12.0-linux-x86_64.tar.gz"
+      sha256 "6c32a11f862c14a9058caae7313ff9e53ea23a3584a319c6ce6458728088a74d"
     end
 
     on_arm do
-      url "https://github.com/miyu-agent/litemiyu/releases/download/v2026.11.3/litemiyu-2026.11.3-linux-aarch64.tar.gz"
-      sha256 "011f9b1f7d74dad570507dfb06999a27651ed00f738bedcc2e9ae4d88747ddb8"
+      url "https://github.com/miyu-agent/litemiyu/releases/download/v2026.12.0/litemiyu-2026.12.0-linux-aarch64.tar.gz"
+      sha256 "6b7212f90c5562941ec070a77f66ac35381d6a80cc2b735434b2c7bca0300fb6"
     end
   end
 
+  # 压缩包里的技能 skills/web/（WS-2b）放进 pkgshare（Cellar/litemiyu/<版本>/share/litemiyu/skills/web/）：程序照自己的真实位置
+  # （Cellar/litemiyu/<版本>/bin）旁边的 ../share/litemiyu/skills 认它。前缀不固定，SKILL.md 里的 {dir} 装的时候换成这里的路径。
   def install
     bin.install "litemiyu"
     prefix.install "THIRD-PARTY-LICENSES.txt"
+    pkgshare.install "skills"
+    inreplace pkgshare/"skills/web/SKILL.md", "{dir}", (pkgshare/"skills/web").to_s
   end
 
   test do
