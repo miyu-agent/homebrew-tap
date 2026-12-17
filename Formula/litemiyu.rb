@@ -9,37 +9,36 @@
 class Litemiyu < Formula
   desc "Extremely lightweight yet user-friendly TUI agent harness for everyday work"
   homepage "https://github.com/miyu-agent/litemiyu"
-  version "2026.12.1"
+  version "2026.12.2"
   license "AGPL-3.0-or-later"
 
   on_macos do
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/miyu-agent/litemiyu/releases/download/v2026.12.1/litemiyu-2026.12.1-macos-aarch64.tar.gz"
-      sha256 "697a0eba4ce9a00f0ee1ff74b0b3eda6649bf3df3077486f3a20274d2dd39b58"
+      url "https://github.com/miyu-agent/litemiyu/releases/download/v2026.12.2/litemiyu-2026.12.2-macos-aarch64.tar.gz"
+      sha256 "e445a1238234497f964df140cafa3890ef5799498b4324407e9b4e2f5a1bf23b"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/miyu-agent/litemiyu/releases/download/v2026.12.1/litemiyu-2026.12.1-linux-x86_64.tar.gz"
-      sha256 "90591e1fa8d3b37f9054b93035d760d876b95369c3d35bdeaead33d575302c49"
+      url "https://github.com/miyu-agent/litemiyu/releases/download/v2026.12.2/litemiyu-2026.12.2-linux-x86_64.tar.gz"
+      sha256 "daadad194f5989bdfb2df3950d191916d868957e8ce8200c9576d3793fc6eeb0"
     end
 
     on_arm do
-      url "https://github.com/miyu-agent/litemiyu/releases/download/v2026.12.1/litemiyu-2026.12.1-linux-aarch64.tar.gz"
-      sha256 "47c4f57fcfb3a7aff390f0857bcd39cdad90f7bdf8434803e8daebed49fd59af"
+      url "https://github.com/miyu-agent/litemiyu/releases/download/v2026.12.2/litemiyu-2026.12.2-linux-aarch64.tar.gz"
+      sha256 "18cf81b1480589055ee37afa9fbe53969f0fa75127eeeabd169b35807905c64e"
     end
   end
 
-  # 压缩包里的技能 skills/web/（WS-2b）放进 pkgshare（Cellar/litemiyu/<版本>/share/litemiyu/skills/web/）：程序照自己的真实位置
-  # （Cellar/litemiyu/<版本>/bin）旁边的 ../share/litemiyu/skills 认它。前缀不固定，SKILL.md 里的 {dir} 装的时候换成这里的路径。
+  # 压缩包里随程序装的工具 tools/web（CT-10）放进 pkgshare（Cellar/litemiyu/<版本>/share/litemiyu/tools/web，执行权限照原样）：
+  # 程序照自己的真实位置（Cellar/litemiyu/<版本>/bin）旁边的 ../share/litemiyu/tools 认它。
   def install
     bin.install "litemiyu"
     prefix.install "THIRD-PARTY-LICENSES.txt"
-    pkgshare.install "skills"
-    inreplace pkgshare/"skills/web/SKILL.md", "{dir}", (pkgshare/"skills/web").to_s
+    pkgshare.install "tools"
   end
 
   test do
