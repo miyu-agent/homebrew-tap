@@ -3,9 +3,9 @@
 class MiyuWebui < Formula
   desc "AI assistant that runs on your own computer: the web interface"
   homepage "https://github.com/miyu-agent/miyu"
-  url "https://github.com/miyu-agent/miyu/releases/download/v2026.12.3/webui-2026.12.3-macos-aarch64.tar.gz"
-  version "2026.12.3"
-  sha256 "edd2deb1877f2cee58ad2387a59b46a3924493445502fa9a72dc2c8a39071ca0"
+  url "https://github.com/miyu-agent/miyu/releases/download/v2026.12.4/webui-2026.12.5-macos-aarch64.tar.gz"
+  version "2026.12.5"
+  sha256 "632c16cba2659bf277e41cc471af0f6381749568446f6a8f182972adf3f7a6c8"
   license "AGPL-3.0-or-later"
 
   depends_on arch: :arm64
