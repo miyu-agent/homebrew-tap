@@ -9,27 +9,27 @@
 class Litemiyu < Formula
   desc "Extremely lightweight yet user-friendly TUI agent harness for everyday work"
   homepage "https://github.com/miyu-agent/litemiyu"
-  version "2026.12.2"
+  version "2026.12.3"
   license "AGPL-3.0-or-later"
 
   on_macos do
     depends_on arch: :arm64
 
     on_arm do
-      url "https://github.com/miyu-agent/litemiyu/releases/download/v2026.12.2/litemiyu-2026.12.2-macos-aarch64.tar.gz"
-      sha256 "e445a1238234497f964df140cafa3890ef5799498b4324407e9b4e2f5a1bf23b"
+      url "https://github.com/miyu-agent/litemiyu/releases/download/v2026.12.3/litemiyu-2026.12.3-macos-aarch64.tar.gz"
+      sha256 "6a8ba1662fdf58f57fbeecc30d639cb8bf7f792cd605547f618905fe842f43b8"
     end
   end
 
   on_linux do
     on_intel do
-      url "https://github.com/miyu-agent/litemiyu/releases/download/v2026.12.2/litemiyu-2026.12.2-linux-x86_64.tar.gz"
-      sha256 "daadad194f5989bdfb2df3950d191916d868957e8ce8200c9576d3793fc6eeb0"
+      url "https://github.com/miyu-agent/litemiyu/releases/download/v2026.12.3/litemiyu-2026.12.3-linux-x86_64.tar.gz"
+      sha256 "a1c026f86332d80f9359a098a8af002563297eb84aaa317bd2754529daa17079"
     end
 
     on_arm do
-      url "https://github.com/miyu-agent/litemiyu/releases/download/v2026.12.2/litemiyu-2026.12.2-linux-aarch64.tar.gz"
-      sha256 "18cf81b1480589055ee37afa9fbe53969f0fa75127eeeabd169b35807905c64e"
+      url "https://github.com/miyu-agent/litemiyu/releases/download/v2026.12.3/litemiyu-2026.12.3-linux-aarch64.tar.gz"
+      sha256 "928047844edc41bce90c70d50c2a6915f419aecbe6ec7f44fdcf9268ad510627"
     end
   end
 
