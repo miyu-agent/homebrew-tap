@@ -4,8 +4,8 @@
 # 没签名、没公证：第一次打开要去「系统设置 → 隐私与安全性」放行，caveats 里写着。
 # 这个文件是模板，由 `cargo xtask packaging <标签> --sums <SHA256SUMS>` 填好，再推到 tap 仓库 miyu-agent/homebrew-tap 的 Casks/。
 cask "miyu-agent-desktop" do
-  version "2026.12.8"
-  sha256 "9d4912893f9f6d873b6fa8fa42bf3152c366e1d1628bd2a4179055bdff91401d"
+  version "2026.12.9"
+  sha256 "dca900a709fdd8b5888c62469575ba362db06bd86389adf5f955b1f4e16cb20d"
 
   url "https://github.com/miyu-agent/miyu/releases/download/v#{version}/miyu-agent-desktop-#{version}-macos-aarch64.dmg"
   name "Miyu"

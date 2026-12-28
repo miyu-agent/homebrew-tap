@@ -5,9 +5,9 @@
 class MiyuAgent < Formula
   desc "AI assistant that runs on your own computer: core and terminal interface"
   homepage "https://github.com/miyu-agent/miyu"
-  url "https://github.com/miyu-agent/miyu/releases/download/v2026.12.8/SHA256SUMS"
-  version "2026.12.8"
-  sha256 "7f8eebae335a414fcd7e0c7e4bc1427e1669e350f92e2366f95e2b138c77d035"
+  url "https://github.com/miyu-agent/miyu/releases/download/v2026.12.9/SHA256SUMS"
+  version "2026.12.9"
+  sha256 "b3e430f0c5c6e3780fe7786e903f34a59195b457012c397906617901fff0d1bb"
   license "AGPL-3.0-or-later"
 
   depends_on arch: :arm64
